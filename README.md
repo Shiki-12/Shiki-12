@@ -30,7 +30,7 @@
 </h3>
 
 <ul>
-<li><strong>My Website:</strong> fatargz.my.id</li>
+<li><strong>My Website:</strong> <a href="https://fatargz.my.id">fatargz.my.id</a></li>
   <li><strong>Current Objective:</strong> Nime Nime website and fortifying Laravel backends.</li>
   <li><strong>Knowledge Acquisition:</strong> Advanced Cybersecurity vectors, PHP internals, and Linux system administration, next.js .</li>
   <li><strong>Communication:</strong> <a href="mailto:fatar.gaza21@gmail.com">fatar.gaza21@gmail.com</a></li>
