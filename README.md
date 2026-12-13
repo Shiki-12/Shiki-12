@@ -10,7 +10,7 @@
           My existence is dedicated to constructing scalable backends and learning making website, all while adhering to the strictest protocols of cybersecurity.
         </p>
         <p>
-           Currently resolving: <strong>Laravel madura & Nime-nime</strong>.
+           Currently resolving: <strong>rust application & design portofolio</strong>.
         </p>
       </div>
     </td>
@@ -31,8 +31,8 @@
 
 <ul>
 <li><strong>My Website:</strong> <a href="https://fatargz.my.id">fatargz.my.id</a></li>
-  <li><strong>Current Objective:</strong> Nime Nime website and fortifying Laravel backends.</li>
-  <li><strong>Knowledge Acquisition:</strong> Advanced Cybersecurity vectors, PHP internals, and Linux system administration, next.js .</li>
+  <li><strong>Current Objective:</strong> learning devops, make any application or website.</li>
+  <li><strong>Knowledge Acquisition:</strong> Cybersecurity vectors, PHP internals, and Linux system administration, next.js .</li>
   <li><strong>Communication:</strong> <a href="mailto:fatar.gaza21@gmail.com">fatar.gaza21@gmail.com</a></li>
   <li><strong>Core Philosophy:</strong> <em>"Want to be skilled programmer but reluctant to code."</em></li>
 </ul>
