@@ -30,8 +30,8 @@
 </h3>
 
 <ul>
-<li><strong>My Website:</strong> <a href="https://fatargz.my.id">fatargz.my.id</a></li>
-  <li><strong>Current Objective:</strong> learning devops, make any application or website.</li>
+  <li><strong>My Website:</strong> <a href="https://fatargz.my.id">fatargz.my.id</a></li>
+  <li><strong>Current Objective:</strong> learning devops, make any application or website, make AegisPC</li>
   <li><strong>Knowledge Acquisition:</strong> Cybersecurity vectors, PHP internals, and Linux system administration, next.js .</li>
   <li><strong>Communication:</strong> <a href="mailto:fatar.gaza21@gmail.com">fatar.gaza21@gmail.com</a></li>
   <li><strong>Core Philosophy:</strong> <em>"Want to be skilled programmer but reluctant to code."</em></li>
@@ -59,26 +59,28 @@
   
   <br/>
 
+  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" />
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
   <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
   
   <br/>
 
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
   <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
 
   <br/><br/>
+</div>
 
-  
 <div align="center">
   <h2>📊 Telemetry & Achievements</h2>
 
   <img src="https://streak-stats.demolab.com?user=Shiki-12&theme=tokyonight&hide_border=false&date_format=j%20M%5B%20Y%5D" alt="Shiki-12 Streak" />
 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shiki-12&theme=tokyonight" alt="Profile Details" />
-
 </div>
