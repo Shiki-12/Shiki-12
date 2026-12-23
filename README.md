@@ -3,11 +3,11 @@
     <td width="65%">
       <div align="left">
         <h1>Greetings, I am <a href="https://github.com/Shiki-12">FatarGz</a>.</h1>
-        <h3><em>"The supremacy of 2D characters and clean code."</em></h3>
+        <h3><em>"Even the strongest among us can fall apart when we lose someone we love."</em></h3>
         <br/>
         <p>
           I am a specialized developer from Indonesia, architecting solutions within the digital ether. 
-          My existence is dedicated to constructing scalable backends and learning making website, all while adhering to the strictest protocols of cybersecurity.
+          My existence is dedicated to constructing scalable backends and learning making website, and i focusing to learn about Sysadmin and making application too.
         </p>
         <p>
            Currently resolving: <strong>rust application & design portofolio</strong>.
